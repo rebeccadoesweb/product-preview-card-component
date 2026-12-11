@@ -18,8 +18,8 @@ This is a solution to the [Product preview card component challenge on Frontend 
 
 ### Links
 
-- Solution URL: [Frontend Mentor]()
-- Live Site URL: [GitHub Pages]()
+- Solution URL: [Frontend Mentor](https://www.frontendmentor.io/solutions/responsive-product-preview-card-using-html-and-css-Mej6Vgp1YJ)
+- Live Site URL: [GitHub Pages](https://rebeccadoesweb.github.io/product-preview-card-component/)
 
 ## My process
 
