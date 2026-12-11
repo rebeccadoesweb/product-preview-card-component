@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta name="description" content="Frontend Mentor - Product preview card component">
+  <meta name="keywords" content="Frontend Mentor, HTML, CSS">
+  <meta name="author" content="Rebecca Padgett">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Product preview card component</title>
+  <!-- !css -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+<body>
+  <main class="spacing-sm">
+    <h1 class="visually-hidden">Product preview card component</h1>
+    <article class="product">
+      <picture>
+        <source media="(min-width: 37.5em)" srcset="./assets/images/image-product-desktop.jpg">
+        <img class="product__img" src="./assets/images/image-product-mobile.jpg"
+          alt="Gabrielle Chanel perfume bottle surrounded by green leaves">
+      </picture>
+      <div class="product__text-group grid-w-gap">
+        <p class="product__category">Perfume</p>
+        <h2 class="product__title text-title">Gabrielle Essence Eau De Parfum</h2>
+        <p>A floral, solar and voluptuous interpretation composed by Olivier Polge,
+          Perfumer-Creator for the House of CHANEL.</p>
+        <div class="product__pice-group flex-w-gap">
+          <span class="visually-hidden">Current price: </span>
+          <span class="product__price text-title">$149.99</span>
+          <span>
+            <span class="visually-hidden">Old price:</span>
+            <s>$169.99</s>
+          </span>
+        </div>
+        <button class="product__button flex-center">
+          <img src="./assets/images/icon-cart.svg" width="15" height="16" alt="" aria-hidden="true">
+          Add to Cart
+          <span class="visually-hidden">Gabrielle Essence Eau De Parfum</span>
+        </button>
+      </div>
+    </article>
+  </main>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://www.frontendmentor.io/profile/rebeccadoesweb">Rebecca Padgett</a>.
+  </footer>
+</body>
+
+</html>
